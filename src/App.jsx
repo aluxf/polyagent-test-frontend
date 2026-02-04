@@ -1,5 +1,9 @@
 import React, { useState, useEffect } from 'react'
 
+function UserStats() {
+  return <p>Total Users: 42</p>
+}
+
 function App() {
   const [users, setUsers] = useState([])
 
@@ -12,6 +16,7 @@ function App() {
   return (
     <div>
       <h1>Mock Frontend</h1>
+      <UserStats />
       <h2>Users</h2>
       <ul>
         {users.map(user => (
