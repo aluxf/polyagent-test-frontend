@@ -1,0 +1,14 @@
+{
+  "name": "mock-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "echo 'Dev server would start here'",
+    "build": "echo 'Build would run here'",
+    "test": "echo 'No tests yet'"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  }
+}
